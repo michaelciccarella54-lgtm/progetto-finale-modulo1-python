@@ -1,0 +1,31 @@
+Data,Negozio,Prodotto,Quantita,Prezzo_unitario
+2023-09-01,Milano, Smartphone, 5,499.99
+2023-09-01,Roma, Laptop, 2,2899.99
+2023-09-01,Napoli, TV, 3,3699.99
+2023-09-02,Milano, Tablet, 4,4299.99
+2023-09-02,Roma,Smartwatch,6,199.99
+2023-09-02,Napoli,Cuffie,8,79.99
+2023-09-03,Milano,Laptop,3,950.00
+2023-09-03,Roma,TV,2,720.00
+2023-09-03,Napoli,Smartphone,7,520.00
+2023-09-04,Milano,Cuffie,10,89.99
+2023-09-04,Roma,Tablet,5,310.00
+2023-09-04,Napoli,Smartwatch,4,210.00
+2023-09-05,Milano,TV,2,680.00
+2023-09-05,Roma,Smartphone,6,510.00
+2023-09-05,Napoli,Laptop,2,920.00
+2023-09-06,Milano,Tablet,3,305.00
+2023-09-06,Roma,Cuffie,9,75.00
+2023-09-06,Napoli,TV,1,710.00
+2023-09-07,Milano,Smartwatch,5,205.00
+2023-09-07,Roma,Laptop,4,880.00
+2023-09-07,Napoli,Tablet,6,290.00
+2023-09-08,Milano,Smartphone,8,530.00
+2023-09-08,Roma,TV,3,700.00
+2023-09-08,Napoli,Cuffie,7,85.00
+2023-09-09,Milano,Laptop,2,970.00
+2023-09-09,Roma,Smartwatch,6,215.00
+2023-09-09,Napoli,Smartphone,5,505.00
+2023-09-10,Milano,TV,4,690.00
+2023-09-10,Roma,Tablet,3,315.00
+2023-09-10,Napoli,Laptop,3,910.00

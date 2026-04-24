@@ -1,0 +1,31 @@
+Data,Negozio,Prodotto,Quantita,Prezzo_unitario,Incasso,Categoria
+2023-09-01,Milano, Smartphone,5,499.99,2499.95,
+2023-09-01,Roma, Laptop,2,2899.99,5799.98,
+2023-09-01,Napoli, TV,3,3699.99,11099.97,
+2023-09-02,Milano, Tablet,4,4299.99,17199.96,
+2023-09-02,Roma,Smartwatch,6,199.99,1199.94,Informatica
+2023-09-02,Napoli,Cuffie,8,79.99,639.92,Elettronica
+2023-09-03,Milano,Laptop,3,950.0,2850.0,Informatica
+2023-09-03,Roma,TV,2,720.0,1440.0,Elettrodomestici
+2023-09-03,Napoli,Smartphone,7,520.0,3640.0,Informatica
+2023-09-04,Milano,Cuffie,10,89.99,899.9,Elettronica
+2023-09-04,Roma,Tablet,5,310.0,1550.0,Informatica
+2023-09-04,Napoli,Smartwatch,4,210.0,840.0,Informatica
+2023-09-05,Milano,TV,2,680.0,1360.0,Elettrodomestici
+2023-09-05,Roma,Smartphone,6,510.0,3060.0,Informatica
+2023-09-05,Napoli,Laptop,2,920.0,1840.0,Informatica
+2023-09-06,Milano,Tablet,3,305.0,915.0,Informatica
+2023-09-06,Roma,Cuffie,9,75.0,675.0,Elettronica
+2023-09-06,Napoli,TV,1,710.0,710.0,Elettrodomestici
+2023-09-07,Milano,Smartwatch,5,205.0,1025.0,Informatica
+2023-09-07,Roma,Laptop,4,880.0,3520.0,Informatica
+2023-09-07,Napoli,Tablet,6,290.0,1740.0,Informatica
+2023-09-08,Milano,Smartphone,8,530.0,4240.0,Informatica
+2023-09-08,Roma,TV,3,700.0,2100.0,Elettrodomestici
+2023-09-08,Napoli,Cuffie,7,85.0,595.0,Elettronica
+2023-09-09,Milano,Laptop,2,970.0,1940.0,Informatica
+2023-09-09,Roma,Smartwatch,6,215.0,1290.0,Informatica
+2023-09-09,Napoli,Smartphone,5,505.0,2525.0,Informatica
+2023-09-10,Milano,TV,4,690.0,2760.0,Elettrodomestici
+2023-09-10,Roma,Tablet,3,315.0,945.0,Informatica
+2023-09-10,Napoli,Laptop,3,910.0,2730.0,Informatica
